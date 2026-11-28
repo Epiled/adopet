@@ -1,6 +1,6 @@
 {
   "name": "adopet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Site sobre adoção de pets",
   "main": "index.html",
   "scripts": {
